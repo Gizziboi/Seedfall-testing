@@ -1,0 +1,14 @@
+smoke
+xpause
+lupause
+escland
+iking
+iland
+ikselect
+ikmove
+xspecies
+ikhud
+ikpause
+islag
+ikramp
+ikberg
